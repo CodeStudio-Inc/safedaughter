@@ -18,7 +18,7 @@ export function SiteFooter() {
               </p>
             </div>
             <p className="mt-2 text-sm text-slate-600">
-              Privacy-first support, learning, and mentorship for girls and families.
+              Privacy-first support, learning, and mentorship rooted in Ethiopia and expanding across Africa.
             </p>
           </div>
           <div className="flex flex-wrap gap-6 text-sm">

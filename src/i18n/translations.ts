@@ -16,7 +16,7 @@ export const translations = {
     "nav.logout": "Logout",
     "hero.title": "Safe, empowered futures for girls and families",
     "hero.subtitle":
-      "Education, mentorship, safety reporting, and community support in one trusted place.",
+      "Education, mentorship, safety reporting, and community support rooted in Ethiopia and expanding across Africa.",
     "hero.cta": "Explore programs",
     "section.programs": "Programs",
     "section.resources": "Resources",
@@ -33,7 +33,7 @@ export const translations = {
     "program.detail.resources": "Resources",
     "program.detail.events": "Upcoming events",
     "program.detail.back": "Back to programs",
-    "footer.notice": "Privacy-first platform with moderated community spaces.",
+    "footer.notice": "Privacy-first platform rooted in Ethiopia and expanding support across Africa.",
   },
   am: {
     "app.name": "የደህንነት ልጃገረድ ተነሳሽነት",
