@@ -250,8 +250,16 @@ export async function POST(request: Request) {
           actionType: "report_created",
           timestamp: createdDate,
           note: "Report submitted",
+          before: undefined,
+          after: undefined,
         },
-      ],
+      ] as Array<{
+        actionType: string;
+        timestamp: Date;
+        note?: string;
+        before?: string;
+        after?: string;
+      }>,
       
       createdAt: createdDate,
       updatedAt: createdDate,

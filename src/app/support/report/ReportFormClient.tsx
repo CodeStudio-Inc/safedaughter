@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
-export function ReportFormClient() {
+export default function ReportFormClient() {
   const router = useRouter();
   
   // Basic fields

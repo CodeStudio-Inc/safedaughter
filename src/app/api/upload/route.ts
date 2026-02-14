@@ -4,12 +4,6 @@ import { getSessionUserById } from "@/lib/auth";
 import { uploadToCloudinary } from "@/lib/cloudinary";
 import { rateLimit } from "@/lib/rateLimit";
 
-export const config = {
-  api: {
-    bodyParser: false,
-  },
-};
-
 const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB
 const ALLOWED_TYPES = [
   "image/jpeg",

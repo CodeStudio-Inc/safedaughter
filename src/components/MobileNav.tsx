@@ -3,8 +3,15 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useI18n } from "@/i18n/useI18n";
+import type { TranslationKey } from "@/i18n/translations";
 
-const navItems = [
+type NavItem = {
+  href: string;
+  labelKey?: TranslationKey;
+  label?: string;
+};
+
+const navItems: NavItem[] = [
   { href: "/", labelKey: "nav.home" },
   { href: "/programs", labelKey: "nav.programs" },
   { href: "/community", labelKey: "nav.community" },
@@ -24,7 +31,9 @@ export function MobileNav() {
             item.href === "/"
               ? pathname === "/"
               : pathname === item.href || pathname.startsWith(`${item.href}/`);
-          const label = item.labelKey ? t(item.labelKey) : item.label ?? "";
+          const label = item.labelKey
+            ? t(item.labelKey as TranslationKey)
+            : item.label ?? "";
 
           return (
             <Link

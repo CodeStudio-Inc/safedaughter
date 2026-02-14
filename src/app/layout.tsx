@@ -25,6 +25,30 @@ export const metadata: Metadata = {
   title: "Safe Daughter Initiative",
   description:
     "Education, mentorship, safety reporting, and community support for girls and families.",
+  icons: {
+    icon: "https://res.cloudinary.com/dwa3soopc/image/upload/v1771102399/safedaughter/356fe4e2-1_wbxeil.png",
+    apple: "https://res.cloudinary.com/dwa3soopc/image/upload/v1771102399/safedaughter/356fe4e2-1_wbxeil.png",
+  },
+  openGraph: {
+    title: "Safe Daughter Initiative",
+    description:
+      "Education, mentorship, safety reporting, and community support for girls and families.",
+    images: [
+      {
+        url: "https://res.cloudinary.com/dwa3soopc/image/upload/v1771102399/safedaughter/356fe4e2-1_wbxeil.png",
+        width: 1200,
+        height: 630,
+        alt: "Safe Daughter Initiative logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Safe Daughter Initiative",
+    description:
+      "Education, mentorship, safety reporting, and community support for girls and families.",
+    images: ["https://res.cloudinary.com/dwa3soopc/image/upload/v1771102399/safedaughter/356fe4e2-1_wbxeil.png"],
+  },
 };
 
 export default function RootLayout({
